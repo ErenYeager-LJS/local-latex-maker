@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local LaTeX Maker"
+  short_description: "Generate PDFs with local LaTeX engines"
+  default_prompt: "Use $local-latex-maker to generate a PDF from local LaTeX sources."
